@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Student Dashboard | PARTIDO STATE UNIVERSITY
+  </title>
+  <link href="../css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="PARSU logo" class="brand__logo" src="../images/parsu-logo.png"/>
+    <span class="brand__text">
+     <strong>
+      PARTIDO STATE UNIVERSITY
+     </strong>
+     <small>
+      STUDENT SERVICES PORTAL
+     </small>
+    </span>
+   </a>
+   <nav class="topbar__nav">
+    <a aria-current="page" href="index.html">
+     Dashboard
+    </a>
+    <a href="services.html">
+     All Services
+    </a>
+    <a href="queue.html">
+     My Queue
+    </a>
+   </nav>
+   <div class="topbar__user">
+    <div class="user">
+     <strong>
+      Carlo Reyes
+     </strong>
+     <small>
+      BS Accountancy 
+     </small>
+    </div>
+    <a class="account-btn" href="../login.html">
+     Sign out
+    </a>
+   </div>
+  </header>
+  <div class="app">
+   <aside class="sidebar">
+    <p class="sidebar__title">
+     STUDENT MENU
+    </p>
+    <nav class="sidebar__nav">
+     <a class="sidebar__link is-active" href="index.html">
+      <span>
+       ▣
+      </span>
+      Dashboard
+     </a>
+     <a class="sidebar__link" href="services.html">
+      <span>
+      </span>
+      All Services
+     </a>
+     <a class="sidebar__link" href="queue.html">
+      <span>
+       ◷
+      </span>
+      My Queue
+     </a>
+     <a class="sidebar__link" href="index.html#upcoming">
+      <span>
+       ▦
+      </span>
+      My Appointments
+     </a>
+     <a class="sidebar__link" href="../login.html">
+      <span>
+      </span>
+      Sign out
+     </a>
+    </nav>
+   </aside>
+   <main class="main">
+    <div class="page-head">
+     <div>
+      <h1>
+       Good morning, Carlo!
+      </h1>
+      <p class="muted">
+       Book a service, track your request, and follow your queue in one place.
+      </p>
+     </div>
+     <a class="btn btn--primary" href="services.html">
+      Browse all services
+     </a>
+    </div>
+    <div class="grid grid--4 stats">
+     <article class="card stat">
+      <span class="stat__label">
+       UPCOMING
+      </span>
+      <strong class="stat__value">
+       1
+      </strong>
+      <span class="muted small">
+       Next: Oct 5, 2026
+      </span>
+     </article>
+     <article class="card stat">
+      <span class="stat__label">
+       PENDING
+      </span>
+      <strong class="stat__value">
+       1
+      </strong>
+      <span class="muted small">
+       Awaiting staff review
+      </span>
+     </article>
+     <article class="card stat">
+      <span class="stat__label">
+       ACTIVE QUEUE
+      </span>
+      <strong class="stat__value">
+       #1
+      </strong>
+      <span class="muted small">
+       Guidance Confirmed
+      </span>
+     </article>
+     <article class="card stat">
+      <span class="stat__label">
+       COMPLETED
+      </span>
+      <strong class="stat__value">
+       4
+      </strong>
+      <span class="muted small">
+       This semester
+      </span>
+     </article>
+    </div>
+    <section class="card section" id="upcoming">
+     <div class="section-head">
+      <div>
+       <h2>
+        Upcoming appointment
+       </h2>
+       <p class="muted">
+        Your confirmed appointment and current request.
+       </p>
+      </div>
+      <a class="link" href="queue.html">
+       View all requests
+      </a>
+     </div>
+     <div class="grid grid--2">
+      <div class="card card--flat card--tint">
+       <span class="badge badge--confirmed">
+        CONFIRMED QUEUE #1
+       </span>
+       <h3 class="heading--spaced">
+        Guidance Appointment
+       </h3>
+       <p class="muted">
+        Monday, October 5, 2026 1:00 PM
+       </p>
+       <p>
+        Guidance and Counseling Library Annex, Room 105
+       </p>
+       <a class="btn btn--blue" href="queue.html">
+        View queue status
+       </a>
+      </div>
+      <div class="notice">
+       <strong>
+        A005 Student Assistance is pending
+       </strong>
+       <p>
+        No queue number or staff has been assigned yet. Staff confirmation will move it to the waiting queue.
+       </p>
+       <a class="link" href="pending.html">
+        View pending request
+       </a>
+      </div>
+     </div>
+    </section>
+    <section class="section" id="offices">
+     <div class="section-head">
+      <div>
+       <h2>
+        University offices
+       </h2>
+       <p class="muted">
+        Choose an office to see its services, requirements, and schedules.
+       </p>
+      </div>
+     </div>
+     <div class="grid grid--3 office-grid">
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         REG
+        </span>
+        <span class="small muted">
+         Administration Building Ground Floor
+        </span>
+       </div>
+       <h3>
+        Registrars Office
+       </h3>
+       <p>
+        Academic records, enrollment, registration, and credentials
+       </p>
+       <a class="link" href="office.html">
+        View office services 
+       </a>
+      </article>
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         ADM
+        </span>
+        <span class="small muted">
+         Administration Building 1st Floor
+        </span>
+       </div>
+       <h3>
+        Administration
+       </h3>
+       <p>
+        General university requests, signatures, facilities, and ID validation
+       </p>
+       <a class="link" href="office-admin.html">
+        View office services 
+       </a>
+      </article>
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         CLN
+        </span>
+        <span class="small muted">
+         Student Center Ground Floor
+        </span>
+       </div>
+       <h3>
+        University Clinic
+       </h3>
+       <p>
+        Medical, dental, health records, and certificates
+       </p>
+       <a class="link" href="office-clinic.html">
+        View office services 
+       </a>
+      </article>
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         GUD
+        </span>
+        <span class="small muted">
+         Library Annex Room 105
+        </span>
+       </div>
+       <h3>
+        Guidance and Counseling
+       </h3>
+       <p>
+        Guidance appointments, counseling, testing, and advising
+       </p>
+       <a class="link" href="office-guidance.html">
+        View office services 
+       </a>
+      </article>
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         SCH
+        </span>
+        <span class="small muted">
+         Administration Building 2nd Floor
+        </span>
+       </div>
+       <h3>
+        Scholarships Unit
+       </h3>
+       <p>
+        Scholarship applications, renewals, grants, and assistance
+       </p>
+       <a class="link" href="office-scholarships.html">
+        View office services 
+       </a>
+      </article>
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         LIB
+        </span>
+        <span class="small muted">
+         Main Library 1st Floor
+        </span>
+       </div>
+       <h3>
+        University Library
+       </h3>
+       <p>
+        Library cards, research assistance, rooms, and clearance
+       </p>
+       <a class="link" href="office-library.html">
+        View office services 
+       </a>
+      </article>
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         OSA
+        </span>
+        <span class="small muted">
+         Student Center 2nd Floor
+        </span>
+       </div>
+       <h3>
+        Student Affairs / OSAS
+       </h3>
+       <p>
+        Student support, organizations, events, IDs, and concerns
+       </p>
+       <a class="link" href="office-student-affairs.html">
+        View office services 
+       </a>
+      </article>
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         CAR
+        </span>
+        <span class="small muted">
+         Student Center 3rd Floor
+        </span>
+       </div>
+       <h3>
+        Career / Placement
+       </h3>
+       <p>
+        Career guidance, job placement, resumes, and OJT
+       </p>
+       <a class="link" href="office-career.html">
+        View office services 
+       </a>
+      </article>
+      <article class="card office-card">
+       <div class="office-card__top">
+        <span class="tag">
+         CSH
+        </span>
+        <span class="small muted">
+         Administration Building Ground Floor
+        </span>
+       </div>
+       <h3>
+        Cashier / Accounting
+       </h3>
+       <p>
+        Payments, receipts, refunds, and installment plans
+       </p>
+       <a class="link" href="office-cashier.html">
+        View office services 
+       </a>
+      </article>
+     </div>
+    </section>
+   </main>
+  </div>
+ </body>
+</html>
+

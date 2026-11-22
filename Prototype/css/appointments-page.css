@@ -1,0 +1,20 @@
+#appt-pending:checked ~ .table-wrap .appt-row:not(.appt-pending),
+#appt-confirmed:checked ~ .table-wrap .appt-row:not(.appt-confirmed),
+#appt-serving:checked ~ .table-wrap .appt-row:not(.appt-serving),
+#appt-completed:checked ~ .table-wrap .appt-row:not(.appt-completed),
+#appt-cancelled:checked ~ .table-wrap .appt-row:not(.appt-cancelled) {
+  display: none;
+}
+
+#appt-all:checked ~ .filter-tabs label[for="appt-all"],
+#appt-pending:checked ~ .filter-tabs label[for="appt-pending"],
+#appt-confirmed:checked ~ .filter-tabs label[for="appt-confirmed"],
+#appt-serving:checked ~ .filter-tabs label[for="appt-serving"],
+#appt-completed:checked ~ .filter-tabs label[for="appt-completed"],
+#appt-cancelled:checked ~ .filter-tabs label[for="appt-cancelled"],
+#show-confirmed:checked ~ .filter-tabs label[for="show-confirmed"],
+#show-pending:checked ~ .filter-tabs label[for="show-pending"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}

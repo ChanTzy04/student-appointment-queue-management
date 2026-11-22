@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   My Queue and Requests | PARTIDO STATE UNIVERSITY
+  </title>
+  <link href="../css/queue.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="PARSU logo" class="brand__logo" src="../images/parsu-logo.png"/>
+    <span class="brand__text">
+     <strong>
+      PARTIDO STATE UNIVERSITY
+     </strong>
+     <small>
+      STUDENT SERVICES PORTAL
+     </small>
+    </span>
+   </a>
+   <nav class="topbar__nav">
+    <a aria-current="page" href="index.html">
+     Dashboard
+    </a>
+    <a href="services.html">
+     All Services
+    </a>
+    <a href="queue.html">
+     My Queue
+    </a>
+   </nav>
+   <div class="topbar__user">
+    <div class="user">
+     <strong>
+      Carlo Reyes
+     </strong>
+     <small>
+      BS Accountancy S003
+     </small>
+    </div>
+    <a class="account-btn" href="../login.html">
+     Sign out
+    </a>
+   </div>
+  </header>
+  <div class="app">
+   <aside class="sidebar">
+    <p class="sidebar__title">
+     STUDENT MENU
+    </p>
+    <nav class="sidebar__nav">
+     <a class="sidebar__link" href="index.html">
+      <span>
+       ▣
+      </span>
+      Dashboard
+     </a>
+     <a class="sidebar__link" href="services.html">
+      <span>
+      </span>
+      All Services
+     </a>
+     <a class="sidebar__link is-active" href="queue.html">
+      <span>
+       ◷
+      </span>
+      My Queue
+     </a>
+     <a class="sidebar__link" href="index.html#upcoming">
+      <span>
+       ▦
+      </span>
+      My Appointments
+     </a>
+     <a class="sidebar__link" href="../login.html">
+      Sign out
+     </a>
+    </nav>
+   </aside>
+   <main class="main">
+    <div class="page-head">
+     <div>
+      <h1>
+       My Queue and Requests
+      </h1>
+      <p class="muted">
+       Track requests from submission through completion.
+      </p>
+     </div>
+     <a class="btn btn--primary" href="services.html">
+      Book another service
+     </a>
+    </div>
+    <section class="card">
+     <input checked="" id="show-confirmed" name="request-view" type="radio"/>
+     <input id="show-pending" name="request-view" type="radio"/>
+     <div class="filter-tabs">
+      <label for="show-confirmed">
+       Confirmed example A004
+      </label>
+      <label for="show-pending">
+       Pending example A005
+      </label>
+     </div>
+     <div class="queue-confirmed">
+      <span class="badge badge--confirmed">
+       CONFIRMED WAITING
+      </span>
+      <h2 class="heading--spaced">
+       A004 Guidance Appointment
+      </h2>
+      <p class="muted">
+       Monday, October 5, 2026 1:00 PM Guidance and Counseling (O003)
+      </p>
+      <div class="tracker">
+       <div class="tracker__item is-active">
+        Pending
+       </div>
+       <div class="tracker__item is-active">
+        Confirmed
+       </div>
+       <div class="tracker__item is-active">
+        In Queue
+       </div>
+       <div class="tracker__item">
+        Completed
+       </div>
+      </div>
+      <div class="grid grid--2">
+       <div>
+        <p>
+         <strong>
+          Queue number:
+         </strong>
+         #1
+        </p>
+        <p>
+         <strong>
+          Assigned staff:
+         </strong>
+         Liza Cruz ST003
+        </p>
+       </div>
+       <div class="notice notice--success">
+        <strong>
+         Now waiting
+        </strong>
+        <p>
+         Please be ready when your queue number is called.
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="queue-pending">
+      <span class="badge badge--pending">
+       PENDING APPROVAL
+      </span>
+      <h2 class="heading--spaced">
+       A005 Student Assistance
+      </h2>
+      <p class="muted">
+       Sunday, October 4, 2026 10:30 AM Student Affairs / OSAS (O002)
+      </p>
+      <div class="tracker">
+       <div class="tracker__item is-active">
+        Pending
+       </div>
+       <div class="tracker__item">
+        Confirmed
+       </div>
+       <div class="tracker__item">
+        In Queue
+       </div>
+       <div class="tracker__item">
+        Completed
+       </div>
+      </div>
+      <div class="notice">
+       <strong>
+        No queue number yet
+       </strong>
+       <p>
+        Staff Pedro Lim has not confirmed this request. Pending requests have no staff assignment or queue number.
+       </p>
+      </div>
+     </div>
+    </section>
+    <section class="card section">
+     <h2>
+      Lifecycle statuses
+     </h2>
+     <p class="muted">
+      Pending Confirmed In Queue Completed. Staff may also mark a request Cancelled when appropriate.
+     </p>
+    </section>
+    <footer class="footer">
+    </footer>
+   </main>
+  </div>
+ </body>
+</html>
+

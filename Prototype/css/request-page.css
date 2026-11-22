@@ -1,0 +1,98 @@
+.form {
+  max-width: 860px;
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 10px 0 22px;
+}
+
+.choice input,
+.filter-tabs input,
+.login-tabs > input {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.choice label {
+  height: 100%;
+  display: block;
+  padding: 13px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.choice label:hover {
+  border-color: var(--blue);
+}
+
+.choice input:checked + label {
+  background: var(--blue-soft);
+  border: 2px solid var(--blue);
+}
+
+.choice label strong,
+.choice label span {
+  display: block;
+}
+
+.choice label span {
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.slot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 20px;
+}
+
+.slot-grid label {
+  padding: 8px 11px;
+  border: 1px solid #b9ccda;
+  border-radius: 8px;
+  color: var(--navy);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.slot-grid input:checked + label {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+.slot-grid input:disabled + label {
+  background: #e9edf0;
+  border-color: #d7dfe5;
+  color: #98a5af;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.summary {
+  position: sticky;
+  top: 18px;
+}
+
+.summary dl {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 8px;
+  font-size: .88rem;
+}
+
+.summary dt {
+  color: var(--muted);
+}
+
+.summary dd {
+  margin: 0;
+  font-weight: 700;
+}

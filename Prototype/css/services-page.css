@@ -1,0 +1,26 @@
+#filter-all:checked ~ .filter-tabs label[for="filter-all"],
+#filter-reg:checked ~ .filter-tabs label[for="filter-reg"],
+#filter-admin:checked ~ .filter-tabs label[for="filter-admin"],
+#filter-clinic:checked ~ .filter-tabs label[for="filter-clinic"],
+#filter-guidance:checked ~ .filter-tabs label[for="filter-guidance"],
+#filter-scholarships:checked ~ .filter-tabs label[for="filter-scholarships"],
+#filter-library:checked ~ .filter-tabs label[for="filter-library"],
+#filter-affairs:checked ~ .filter-tabs label[for="filter-affairs"],
+#filter-career:checked ~ .filter-tabs label[for="filter-career"],
+#filter-cashier:checked ~ .filter-tabs label[for="filter-cashier"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+#filter-reg:checked ~ .service-catalog .catalog-card:not(.office-reg),
+#filter-admin:checked ~ .service-catalog .catalog-card:not(.office-admin),
+#filter-clinic:checked ~ .service-catalog .catalog-card:not(.office-clinic),
+#filter-guidance:checked ~ .service-catalog .catalog-card:not(.office-guidance),
+#filter-scholarships:checked ~ .service-catalog .catalog-card:not(.office-scholarships),
+#filter-library:checked ~ .service-catalog .catalog-card:not(.office-library),
+#filter-affairs:checked ~ .service-catalog .catalog-card:not(.office-affairs),
+#filter-career:checked ~ .service-catalog .catalog-card:not(.office-career),
+#filter-cashier:checked ~ .service-catalog .catalog-card:not(.office-cashier) {
+  display: none;
+}

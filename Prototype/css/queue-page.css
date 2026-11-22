@@ -1,0 +1,14 @@
+#show-confirmed:checked ~ .filter-tabs label[for="show-confirmed"],
+#show-pending:checked ~ .filter-tabs label[for="show-pending"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+#show-pending:checked ~ .queue-confirmed {
+  display: none;
+}
+
+#show-confirmed:checked ~ .queue-pending {
+  display: none;
+}

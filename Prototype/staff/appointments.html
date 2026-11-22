@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Appointments | PARTIDO STATE UNIVERSITY
+  </title>
+  <link href="../css/staff-appointments.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="PARSU logo" class="brand__logo" src="../images/parsu-logo.png"/>
+    <span class="brand__text">
+     <strong>
+      PARTIDO STATE UNIVERSITY
+     </strong>
+     <small>
+      STAFF PORTAL
+     </small>
+    </span>
+   </a>
+   <nav class="topbar__nav">
+    <a aria-current="page" href="index.html">
+     Dashboard
+    </a>
+    <a href="appointments.html">
+     Appointments
+    </a>
+    <a href="index.html#queue">
+     Queue
+    </a>
+    <a href="../app?role=staff">
+     Live appointments
+    </a>
+   </nav>
+   <div class="topbar__user">
+    <div class="user">
+     <strong>
+      Pedro Lim
+     </strong>
+     <small>
+      Student Affairs ST002
+     </small>
+    </div>
+    <a class="account-btn" href="../login.html?role=staff">
+     Sign out
+    </a>
+   </div>
+  </header>
+  <div class="app">
+   <aside class="sidebar">
+    <p class="sidebar__title">
+     STAFF MENU
+    </p>
+    <nav class="sidebar__nav">
+     <a class="sidebar__link" href="index.html">
+      <span>
+       ▣
+      </span>
+      Dashboard
+     </a>
+     <a class="sidebar__link" href="index.html#pending">
+      <span>
+       ▤
+      </span>
+      Pending Requests
+     </a>
+     <a class="sidebar__link" href="index.html#queue">
+      <span>
+       ◷
+      </span>
+      Queue
+     </a>
+     <a class="sidebar__link is-active" href="appointments.html">
+      <span>
+       ▦
+      </span>
+      Appointments
+     </a>
+     <a class="sidebar__link" href="../login.html?role=staff">
+      <span>
+      </span>
+      Sign out
+     </a>
+    </nav>
+   </aside>
+   <main class="main">
+    <div class="page-head">
+     <div>
+      <h1>
+       Appointments
+      </h1>
+      <p class="muted">
+       All appointments for Student Affairs / OSAS O002.
+      </p>
+     </div>
+     <a class="btn btn--light" href="index.html">
+      Back to dashboard
+     </a>
+     <a class="btn btn--primary" href="../app?role=staff">
+      Open live appointments
+     </a>
+    </div>
+    <section class="card">
+     <input checked="" id="appt-all" name="appt-filter" type="radio"/>
+     <input id="appt-pending" name="appt-filter" type="radio"/>
+     <input id="appt-confirmed" name="appt-filter" type="radio"/>
+     <input id="appt-serving" name="appt-filter" type="radio"/>
+     <input id="appt-completed" name="appt-filter" type="radio"/>
+     <input id="appt-cancelled" name="appt-filter" type="radio"/>
+     <div class="filter-tabs">
+      <label for="appt-all">
+       All
+      </label>
+      <label for="appt-pending">
+       Pending
+      </label>
+      <label for="appt-confirmed">
+       Confirmed
+      </label>
+      <label for="appt-serving">
+       Serving
+      </label>
+      <label for="appt-completed">
+       Completed
+      </label>
+      <label for="appt-cancelled">
+       Cancelled
+      </label>
+     </div>
+     <div class="table-wrap">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>
+          Appointment
+         </th>
+         <th>
+          Student
+         </th>
+         <th>
+          Service
+         </th>
+         <th>
+          Date / time
+         </th>
+         <th>
+          Status
+         </th>
+         <th>
+          Queue
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr class="appt-row appt-pending">
+         <td>
+          A005
+         </td>
+         <td>
+          S003 Carlo Reyes
+         </td>
+         <td>
+          Student Assistance
+         </td>
+         <td>
+          Oct 4, 2026 10:30 AM
+         </td>
+         <td>
+          <span class="badge badge--pending">
+           PENDING
+          </span>
+         </td>
+         <td>
+         </td>
+        </tr>
+        <tr class="appt-row appt-confirmed">
+         <td>
+          A002
+         </td>
+         <td>
+          S002 Maria Santos
+         </td>
+         <td>
+          Student Assistance
+         </td>
+         <td>
+          Oct 4, 2026 10:00 AM
+         </td>
+         <td>
+          <span class="badge badge--confirmed">
+           CONFIRMED
+          </span>
+         </td>
+         <td>
+          #1
+         </td>
+        </tr>
+        <tr class="appt-row appt-serving">
+         <td>
+          A001
+         </td>
+         <td>
+          S001 Juan Dela Cruz
+         </td>
+         <td>
+          Organization Registration
+         </td>
+         <td>
+          Oct 4, 2026 9:30 AM
+         </td>
+         <td>
+          <span class="badge badge--serving">
+           SERVING
+          </span>
+         </td>
+         <td>
+          #2
+         </td>
+        </tr>
+        <tr class="appt-row appt-completed">
+         <td>
+          A003
+         </td>
+         <td>
+          S004 Ana Villanueva
+         </td>
+         <td>
+          Student ID Replacement
+         </td>
+         <td>
+          Oct 3, 2026 2:00 PM
+         </td>
+         <td>
+          <span class="badge badge--completed">
+           COMPLETED
+          </span>
+         </td>
+         <td>
+          #4
+         </td>
+        </tr>
+        <tr class="appt-row appt-cancelled">
+         <td>
+          A000
+         </td>
+         <td>
+          S007 Paolo Garcia
+         </td>
+         <td>
+          Activity / Event Permit
+         </td>
+         <td>
+          Oct 2, 2026 11:00 AM
+         </td>
+         <td>
+          <span class="badge badge--cancelled">
+           CANCELLED
+          </span>
+         </td>
+         <td>
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </section>
+    <footer class="footer">
+     Staff appointment list Static front-end
+    </footer>
+   </main>
+  </div>
+ </body>
+</html>
+

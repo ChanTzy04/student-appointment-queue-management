@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Appointment Services | PARTIDO STATE UNIVERSITY</title>
+  <link rel="stylesheet" href="../css/services.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img class="brand__logo" src="../images/parsu-logo.png" alt="PARSU logo">
+      <span class="brand__text">
+        <strong>PARTIDO STATE UNIVERSITY</strong>
+        <small>STUDENT SERVICES PORTAL</small>
+      </span>
+    </a>
+    <nav class="topbar__nav" aria-label="Primary navigation">
+      <a href="index.html">Dashboard</a>
+      <a href="services.html" aria-current="page">All Services</a>
+      <a href="queue.html">My Queue</a>
+    </nav>
+    <div class="topbar__user">
+      <div class="user">
+        <strong>Carlo Reyes</strong>
+        <small>BS Accountancy · S003</small>
+      </div>
+      <a class="account-btn" href="../login.html">Sign out</a>
+    </div>
+  </header>
+
+  <div class="app">
+    <aside class="sidebar">
+      <p class="sidebar__title">STUDENT MENU</p>
+      <nav class="sidebar__nav" aria-label="Student menu">
+        <a class="sidebar__link" href="index.html"><span>▣</span>Dashboard</a>
+        <a class="sidebar__link is-active" href="services.html" aria-current="page"><span>⌕</span>All Services</a>
+        <a class="sidebar__link" href="queue.html"><span>◷</span>My Queue</a>
+        <a class="sidebar__link" href="index.html#upcoming"><span>▦</span>My Appointments</a>
+        <a class="sidebar__link" href="../login.html"><span>↩</span>Sign out</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="page-head">
+        <div>
+          <h1>Student appointment services</h1>
+          <p class="muted">Choose a common service and request an appointment with the appropriate office.</p>
+        </div>
+        <a class="btn btn--light" href="index.html">Back to dashboard</a>
+      </div>
+
+      <div class="steps" aria-label="Appointment process">
+        <span class="step is-current">Choose service</span>
+        <span class="step">Schedule</span>
+        <span class="step">Pending review</span>
+        <span class="step">Queue</span>
+      </div>
+
+      <section class="card service-directory" aria-labelledby="directory-title">
+        <div class="section-head">
+          <div>
+            <h2 id="directory-title">Choose a service</h2>
+            <p class="muted">Browse the most common student appointment services by office.</p>
+          </div>
+        </div>
+
+        <div class="field field--compact">
+          <label for="service-search">Search services</label>
+          <input id="service-search" type="search" placeholder="Try “certificate”, “guidance”, or “medical”">
+        </div>
+
+        <input type="radio" name="filter" id="filter-all" checked>
+        <input type="radio" name="filter" id="filter-reg">
+        <input type="radio" name="filter" id="filter-clinic">
+        <input type="radio" name="filter" id="filter-guidance">
+        <input type="radio" name="filter" id="filter-scholarships">
+        <input type="radio" name="filter" id="filter-library">
+        <input type="radio" name="filter" id="filter-affairs">
+
+        <div class="filter-tabs" aria-label="Filter services by office">
+          <label for="filter-all">All <span class="filter-count">12</span></label>
+          <label for="filter-reg">Registrar <span class="filter-count">4</span></label>
+          <label for="filter-affairs">Student Affairs <span class="filter-count">2</span></label>
+          <label for="filter-guidance">Guidance <span class="filter-count">2</span></label>
+          <label for="filter-clinic">Clinic <span class="filter-count">2</span></label>
+          <label for="filter-scholarships">Scholarships <span class="filter-count">1</span></label>
+          <label for="filter-library">Library <span class="filter-count">1</span></label>
+        </div>
+
+        <div class="grid grid--3 service-catalog">
+          <article class="card service-card catalog-card office-reg">
+            <span class="tag">REG</span>
+            <div>
+              <p class="catalog-card__office">Registrar’s Office · Administration Building, Ground Floor</p>
+              <h3>Transcript of Records (TOR)</h3>
+              <p>Request an official copy of your academic transcript.</p>
+              <p class="muted">For: Graduates and eligible students</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-reg">
+            <span class="tag">REG</span>
+            <div>
+              <p class="catalog-card__office">Registrar’s Office · Administration Building, Ground Floor</p>
+              <h3>Certificate of Enrollment</h3>
+              <p>Request proof of current enrollment at the university.</p>
+              <p class="muted">For: Currently enrolled students</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-reg">
+            <span class="tag">REG</span>
+            <div>
+              <p class="catalog-card__office">Registrar’s Office · Administration Building, Ground Floor</p>
+              <h3>Certificate of Grades</h3>
+              <p>Request a certified record of grades for completed terms.</p>
+              <p class="muted">For: Current and former students</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-reg">
+            <span class="tag">REG</span>
+            <div>
+              <p class="catalog-card__office">Registrar’s Office · Administration Building, Ground Floor</p>
+              <h3>Adding / Dropping Subjects</h3>
+              <p>Submit a subject change request, subject to university policy.</p>
+              <p class="muted">For: Enrolled students</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-affairs">
+            <span class="tag">OSA</span>
+            <div>
+              <p class="catalog-card__office">Student Affairs (OSAS) · Student Center, 2nd Floor</p>
+              <h3>Student Assistance</h3>
+              <p>Request support, referrals, or student welfare assistance.</p>
+              <p class="muted">For: All enrolled students</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-affairs">
+            <span class="tag">OSA</span>
+            <div>
+              <p class="catalog-card__office">Student Affairs (OSAS) · Student Center, 2nd Floor</p>
+              <h3>Student ID Replacement</h3>
+              <p>Request replacement of a lost or damaged student ID.</p>
+              <p class="muted">For: Current students</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-guidance">
+            <span class="tag">GUD</span>
+            <div>
+              <p class="catalog-card__office">Guidance Office · Library Annex, Room 105</p>
+              <h3>Guidance Appointment</h3>
+              <p>Book an individual guidance and support session.</p>
+              <p class="muted">For: All enrolled students</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-guidance">
+            <span class="tag">GUD</span>
+            <div>
+              <p class="catalog-card__office">Guidance Office · Library Annex, Room 105</p>
+              <h3>Career Counseling</h3>
+              <p>Discuss career options, goals, and next steps.</p>
+              <p class="muted">For: Students planning their career</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-clinic">
+            <span class="tag">CLN</span>
+            <div>
+              <p class="catalog-card__office">University Clinic · Student Center, Ground Floor</p>
+              <h3>Medical Consultation</h3>
+              <p>Consult a clinic professional for non-emergency concerns.</p>
+              <p class="muted">For: All enrolled students</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-clinic">
+            <span class="tag">CLN</span>
+            <div>
+              <p class="catalog-card__office">University Clinic · Student Center, Ground Floor</p>
+              <h3>Medical Certificate Request</h3>
+              <p>Request a medical certificate after an eligible clinic visit.</p>
+              <p class="muted">For: Students needing documentation</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+          <article class="card service-card catalog-card office-scholarships">
+            <span class="tag">SCH</span>
+            <div>
+              <p class="catalog-card__office">Scholarships Unit · Administration Building, 2nd Floor</p>
+              <h3>Scholarship Application</h3>
+              <p>Submit an application for available university grants.</p>
+              <p class="muted">For: Eligible new applicants</p>
+              <a class="link" href="../app?book=1">Request appointment →</a>
+            </div>
+          </article>
+
+        </div>
+        <div class="notice notice--top">
+          <strong>Appointment note</strong>
+          <p>Request links open the live booking form. Submitted requests are checked against available slots and saved as pending; staff assign a queue number when they confirm a request.</p>
+        </div>
+      </section>
+
+      <footer class="footer">PARTIDO STATE UNIVERSITY · Student Services Portal · Student appointment services</footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Request Appointment | PARTIDO STATE UNIVERSITY
+  </title>
+  <link href="../css/request.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="PARSU logo" class="brand__logo" src="../images/parsu-logo.png"/>
+    <span class="brand__text">
+     <strong>
+      PARTIDO STATE UNIVERSITY
+     </strong>
+     <small>
+      STUDENT SERVICES PORTAL
+     </small>
+    </span>
+   </a>
+   <nav class="topbar__nav">
+    <a aria-current="page" href="index.html">
+     Dashboard
+    </a>
+    <a href="services.html">
+     All Services
+    </a>
+    <a href="queue.html">
+     My Queue
+    </a>
+   </nav>
+   <div class="topbar__user">
+    <div class="user">
+     <strong>
+      Carlo Reyes
+     </strong>
+     <small>
+      BS Accountancy S003
+     </small>
+    </div>
+    <a class="account-btn" href="../login.html">
+     Sign out
+    </a>
+   </div>
+  </header>
+  <div class="app">
+   <aside class="sidebar">
+    <p class="sidebar__title">
+     STUDENT MENU
+    </p>
+    <nav class="sidebar__nav">
+     <a class="sidebar__link is-active" href="index.html">
+      <span>
+       ▣
+      </span>
+      Dashboard
+     </a>
+     <a class="sidebar__link" href="services.html">
+      All Services
+     </a>
+     <a class="sidebar__link" href="queue.html">
+      <span>
+       ◷
+      </span>
+      My Queue
+     </a>
+     <a class="sidebar__link" href="index.html#upcoming">
+      <span>
+       ▦
+      </span>
+      My Appointments
+     </a>
+     <a class="sidebar__link" href="../login.html">
+      Sign out
+     </a>
+    </nav>
+   </aside>
+   <main class="main">
+    <div class="steps">
+     <span class="step is-done">
+      Choose service
+     </span>
+     <span class="step is-current">
+      Schedule
+     </span>
+     <span class="step">
+      Pending review
+     </span>
+     <span class="step">
+      Queue
+     </span>
+    </div>
+    <div class="row">
+     <nav class="crumbs">
+      <a href="index.html">
+       Home
+      </a>
+      /
+      <a href="office.html">
+       Registrars Office
+      </a>
+      /
+      <strong>
+       Request appointment
+      </strong>
+     </nav>
+     <a class="btn btn--light" href="office.html#services">
+      Back to services
+     </a>
+    </div>
+    <div class="grid grid--2 request-layout">
+     <section>
+      <article class="card request-title">
+       <h2>
+        <span class="tag">
+         SV001
+        </span>
+        Transcript of Records (TOR)
+       </h2>
+       <p>
+        Request an official copy of your academic transcript from the Registrar&rsquo;s Office.
+       </p>
+       <p>
+        <span class="chip">
+         Office: Registrar (O001)
+        </span>
+        <span class="chip">
+         For: Graduates and eligible students
+        </span>
+       </p>
+      </article>
+      <section class="card form">
+       <h2>
+        Choose a schedule
+       </h2>
+       <p class="muted">
+        Each schedule lists its capacity. Time slots stay within the schedule window.
+       </p>
+       <div class="schedule-grid">
+        <div class="choice">
+         <input checked="" id="sch1" name="schedule" type="radio"/>
+         <label for="sch1">
+          <strong>
+           Oct 4, 2026
+          </strong>
+          <span>
+           9:00 11:00 AM
+          </span>
+          <span>
+           18 of 20 slots left
+          </span>
+         </label>
+        </div>
+        <div class="choice">
+         <input id="sch2" name="schedule" type="radio"/>
+         <label for="sch2">
+          <strong>
+           Oct 4, 2026
+          </strong>
+          <span>
+           10:00 AM 12:00 PM
+          </span>
+          <span>
+           13 of 15 slots left
+          </span>
+         </label>
+        </div>
+        <div class="choice">
+         <input id="sch3" name="schedule" type="radio"/>
+         <label for="sch3">
+          <strong>
+           Oct 5, 2026
+          </strong>
+          <span>
+           1:00 3:00 PM
+          </span>
+          <span>
+           9 of 10 slots left
+          </span>
+         </label>
+        </div>
+       </div>
+       <h3>
+        Pick a time slot
+       </h3>
+       <p class="muted small">
+        Grey slots are already booked and cannot be selected.
+       </p>
+       <div class="slot-grid">
+        <input checked="" id="t1" name="time" type="radio"/>
+        <label for="t1">
+         9:00 AM
+        </label>
+        <input disabled="" id="t2" name="time" type="radio"/>
+        <label for="t2">
+         9:30 AM booked
+        </label>
+        <input id="t3" name="time" type="radio"/>
+        <label for="t3">
+         10:00 AM
+        </label>
+        <input id="t4" name="time" type="radio"/>
+        <label for="t4">
+         10:30 AM
+        </label>
+       </div>
+       <div class="field">
+        <label for="purpose">
+         Purpose / request details *
+        </label>
+        <textarea id="purpose" name="purpose" placeholder="Employment, board exam, further study, number of copies&hellip;" required=""></textarea>
+       </div>
+       <div class="notice">
+        <strong>
+         Active appointment notice
+        </strong>
+        <p>
+         You cannot hold two active appointments at the same date and time. If you already have a matching appointment, this request should not be submitted.
+        </p>
+       </div>
+       <a class="btn btn--primary button--spaced" href="../app?book=1">
+        Continue to working booking form
+       </a>
+       <p class="muted small text--spaced">
+        This page is a static preview. Continue to the working app to load current schedules and save the request.
+       </p>
+      </section>
+     </section>
+     <aside class="card summary">
+      <h2>
+       Booking summary
+      </h2>
+      <p class="muted">
+       Example summary for the selected options.
+      </p>
+      <dl>
+       <dt>
+        Service
+       </dt>
+       <dd>
+        Transcript of Records (TOR)
+       </dd>
+       <dt>
+        Office
+       </dt>
+       <dd>
+        Registrar O001
+       </dd>
+       <dt>
+        Schedule
+       </dt>
+       <dd>
+        Oct 4, 2026 9:00 11:00 AM
+       </dd>
+       <dt>
+        Time
+       </dt>
+       <dd>
+        9:00 AM
+       </dd>
+       <dt>
+        Slots left
+       </dt>
+       <dd>
+        18 of 20
+       </dd>
+       <dt>
+        Status
+       </dt>
+       <dd>
+        <span class="badge badge--pending">
+         PENDING after send
+        </span>
+       </dd>
+      </dl>
+     </aside>
+    </div>
+    <footer class="footer">
+     Appointment request Static HTML/CSS prototype
+    </footer>
+   </main>
+  </div>
+ </body>
+</html>
+

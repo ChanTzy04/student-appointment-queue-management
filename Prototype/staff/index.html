@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Staff Dashboard | PARTIDO STATE UNIVERSITY
+  </title>
+  <link href="../css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="PARSU logo" class="brand__logo" src="../images/parsu-logo.png"/>
+    <span class="brand__text">
+     <strong>
+      PARTIDO STATE UNIVERSITY
+     </strong>
+     <small>
+      STAFF PORTAL
+     </small>
+    </span>
+   </a>
+   <nav class="topbar__nav">
+    <a aria-current="page" href="index.html">
+     Dashboard
+    </a>
+    <a href="appointments.html">
+     Appointments
+    </a>
+    <a href="index.html#queue">
+     Queue
+    </a>
+    <a href="../app?role=staff">
+     Live appointments
+    </a>
+   </nav>
+   <div class="topbar__user">
+    <div class="user">
+     <strong>
+      Pedro Lim
+     </strong>
+     <small>
+      Student Affairs ST002
+     </small>
+    </div>
+    <a class="account-btn" href="../login.html?role=staff">
+     Sign out
+    </a>
+   </div>
+  </header>
+  <div class="app">
+   <aside class="sidebar">
+    <p class="sidebar__title">
+     STAFF MENU
+    </p>
+    <nav class="sidebar__nav">
+     <a class="sidebar__link is-active" href="index.html">
+      <span>
+       ▣
+      </span>
+      Dashboard
+     </a>
+     <a class="sidebar__link" href="index.html#pending">
+      <span>
+       ▤
+      </span>
+      Pending Requests
+     </a>
+     <a class="sidebar__link" href="index.html#queue">
+      <span>
+       ◷
+      </span>
+      Queue
+     </a>
+     <a class="sidebar__link" href="appointments.html">
+      <span>
+       ▦
+      </span>
+      Appointments
+     </a>
+     <a class="sidebar__link" href="../login.html?role=staff">
+      <span>
+      </span>
+      Sign out
+     </a>
+    </nav>
+   </aside>
+   <main class="main">
+    <div class="page-head">
+     <div>
+      <h1>
+       Good morning, Pedro!
+      </h1>
+      <p class="muted">
+       Review requests and manage the queue for Student Affairs.
+      </p>
+     </div>
+     <a class="btn btn--primary" href="../app?role=staff">
+      View live appointments
+     </a>
+    </div>
+    <div class="grid grid--4 stats">
+     <article class="card stat">
+      <span class="stat__label">
+       PENDING REQUESTS
+      </span>
+      <strong class="stat__value">
+       1
+      </strong>
+     </article>
+     <article class="card stat">
+      <span class="stat__label">
+       CONFIRMED
+      </span>
+      <strong class="stat__value">
+       1
+      </strong>
+     </article>
+     <article class="card stat">
+      <span class="stat__label">
+       NOW SERVING
+      </span>
+      <strong class="stat__value">
+       0
+      </strong>
+     </article>
+     <article class="card stat">
+      <span class="stat__label">
+       COMPLETED
+      </span>
+      <strong class="stat__value">
+       0
+      </strong>
+     </article>
+    </div>
+    <section class="card section" id="pending">
+     <h2>
+      Pending requests
+     </h2>
+     <p class="muted">
+      Confirming a request also creates its queue record.
+     </p>
+     <div class="table-wrap">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>
+          Appt
+         </th>
+         <th>
+          Student
+         </th>
+         <th>
+          Service
+         </th>
+         <th>
+          Schedule
+         </th>
+         <th>
+          Time
+         </th>
+         <th>
+          Action
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          A005
+         </td>
+         <td>
+          S003 Carlo Reyes
+         </td>
+         <td>
+          Student Assistance
+         </td>
+         <td>
+          SCH002 Oct 4, 2026
+         </td>
+         <td>
+          10:30 AM
+         </td>
+         <td class="actions">
+          <button class="btn btn--sm btn--success" type="button">
+           Confirm assign queue no.
+          </button>
+          <button class="btn btn--sm btn--danger" type="button">
+           Decline
+          </button>
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p class="muted small">
+      Placeholder buttons: actions have no backend and do not change the sample data.
+     </p>
+    </section>
+    <section class="card section" id="queue">
+     <h2>
+      Queue
+     </h2>
+     <p class="muted">
+      Students in line for Student Affairs, in queue-number order.
+     </p>
+     <div class="table-wrap">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>
+          No.
+         </th>
+         <th>
+          Appt
+         </th>
+         <th>
+          Student
+         </th>
+         <th>
+          Service
+         </th>
+         <th>
+          Time
+         </th>
+         <th>
+          Status
+         </th>
+         <th>
+          Action
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          <strong>
+           #1
+          </strong>
+         </td>
+         <td>
+          A002
+         </td>
+         <td>
+          S002 Maria Santos
+         </td>
+         <td>
+          Student Assistance
+         </td>
+         <td>
+          10:00 AM
+         </td>
+         <td>
+          <span class="badge badge--waiting">
+           WAITING
+          </span>
+         </td>
+         <td class="actions">
+          <button class="btn btn--sm btn--navy" type="button">
+           Call to counter
+          </button>
+          <button class="btn btn--sm btn--light" type="button">
+           Complete
+          </button>
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p class="muted small">
+      Placeholder buttons: queue actions require a connected staff backend.
+     </p>
+    </section>
+    <section class="card section" id="schedules">
+     <h2>
+      Schedule capacity
+     </h2>
+     <p class="muted">
+      SCH002 Student Assistance Oct 4, 2026 10:00 AM 12:00 PM
+     </p>
+     <div aria-label="2 of 15 slots booked" class="meter" role="img">
+      <div class="meter__bar">
+      </div>
+     </div>
+     <p>
+      <strong>
+       2 of 15
+      </strong>
+      slots booked 13 left
+     </p>
+    </section>
+    <footer class="footer">
+     PARTIDO STATE UNIVERSITY Staff Portal Student Affairs
+    </footer>
+   </main>
+  </div>
+ </body>
+</html>
+

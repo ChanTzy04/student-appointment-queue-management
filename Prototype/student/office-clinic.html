@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   University Clinic | PARTIDO STATE UNIVERSITY
+  </title>
+  <link href="../css/office-clinic.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="PARSU logo" class="brand__logo" src="../images/parsu-logo.png"/>
+    <span class="brand__text">
+     <strong>
+      PARTIDO STATE UNIVERSITY
+     </strong>
+     <small>
+      STUDENT SERVICES PORTAL
+     </small>
+    </span>
+   </a>
+   <nav class="topbar__nav">
+    <a aria-current="page" href="index.html">
+     Dashboard
+    </a>
+    <a href="services.html">
+     All Services
+    </a>
+    <a href="queue.html">
+     My Queue
+    </a>
+   </nav>
+   <div class="topbar__user">
+    <div class="user">
+     <strong>
+      Carlo Reyes
+     </strong>
+     <small>
+      BS Accountancy  S003
+     </small>
+    </div>
+    <a class="account-btn" href="../login.html">
+     Sign out
+    </a>
+   </div>
+  </header>
+  <div class="app">
+   <aside class="sidebar">
+    <p class="sidebar__title">
+     STUDENT MENU
+    </p>
+    <nav class="sidebar__nav">
+     <a class="sidebar__link is-active" href="index.html">
+      <span>
+       ▣
+      </span>
+      Dashboard
+     </a>
+     <a class="sidebar__link" href="services.html">
+      <span>
+      </span>
+      All Services
+     </a>
+     <a class="sidebar__link" href="queue.html">
+      <span>
+       ◷
+      </span>
+      My Queue
+     </a>
+     <a class="sidebar__link" href="index.html#upcoming">
+      <span>
+       ▦
+      </span>
+      My Appointments
+     </a>
+     <a class="sidebar__link" href="../login.html">
+      <span>
+      </span>
+      Sign out
+     </a>
+    </nav>
+   </aside>
+   <main class="main">
+    <nav class="crumbs">
+     <a href="index.html">
+      Home
+     </a>
+     /
+     <a href="index.html#offices">
+      Offices
+     </a>
+     /
+     <strong>
+      University Clinic
+     </strong>
+    </nav>
+    <!-- SAMPLE OFFICE: add this office to the database later. -->
+    <section class="office-hero">
+     <span class="tag tag--lg">
+      CLN
+     </span>
+     <div>
+      <h1>
+       University Clinic
+      </h1>
+      <p>
+       Student-facing services and appointment requests  Student Center  Ground Floor
+      </p>
+     </div>
+     <a class="btn" href="#services">
+      Office services
+     </a>
+    </section>
+    <section id="services">
+     <div class="section-head">
+      <div>
+       <h2>
+        Available services
+       </h2>
+       <p class="muted">
+        Select a service to view details and request an appointment.
+       </p>
+      </div>
+      <input aria-label="Search office services" class="search" placeholder="Search office services&hellip;" type="search"/>
+     </div>
+     <div class="grid grid--3">
+      <!-- SAMPLE SERVICE: add this service to the database later. -->
+      <article class="card service-card">
+       <span class="tag">
+        01
+       </span>
+       <div>
+        <h3>
+         Medical Consultation
+        </h3>
+        <p>
+         Consult a clinic professional for non-emergency concerns.
+        </p>
+        <p class="muted">
+         For: All enrolled students
+        </p>
+        <a class="link" href="../app?book=1">
+         View Details 
+        </a>
+       </div>
+      </article>
+      <!-- SAMPLE SERVICE: add this service to the database later. -->
+      <article class="card service-card">
+       <span class="tag">
+        02
+       </span>
+       <div>
+        <h3>
+         Medical Certificate Request
+        </h3>
+        <p>
+         Request a medical certificate after an eligible visit.
+        </p>
+        <p class="muted">
+         For: Students needing documentation
+        </p>
+        <a class="link" href="../app?book=1">
+         View Details 
+        </a>
+       </div>
+      </article>
+      <!-- SAMPLE SERVICE: add this service to the database later. -->
+      <article class="card service-card">
+       <span class="tag">
+        03
+       </span>
+       <div>
+        <h3>
+         Dental Check-up
+        </h3>
+        <p>
+         Schedule a basic dental check-up at the clinic.
+        </p>
+        <p class="muted">
+         For: All enrolled students
+        </p>
+        <a class="link" href="../app?book=1">
+         View Details 
+        </a>
+       </div>
+      </article>
+      <!-- SAMPLE SERVICE: add this service to the database later. -->
+      <article class="card service-card">
+       <span class="tag">
+        04
+       </span>
+       <div>
+        <h3>
+         Health Records Update
+        </h3>
+        <p>
+         Update health information and clinic records.
+        </p>
+        <p class="muted">
+         For: All enrolled students
+        </p>
+        <a class="link" href="../app?book=1">
+         View Details 
+        </a>
+       </div>
+      </article>
+     </div>
+     <div class="notice row--spaced">
+      <strong>
+       Before requesting a service
+      </strong>
+     </div>
+    </section>
+    <footer class="footer">
+     University Clinic  PARSU Student Services Portal
+    </footer>
+   </main>
+  </div>
+ </body>
+</html>
+

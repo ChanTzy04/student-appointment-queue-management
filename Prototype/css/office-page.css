@@ -1,0 +1,47 @@
+.office-grid .card {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+}
+
+.office-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.office-card h3 {
+  margin-top: 12px;
+}
+
+.office-card p {
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.office-card .link {
+  margin-top: auto;
+}
+
+.service-card {
+  min-height: 180px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.service-card h3 {
+  margin-top: 1px;
+}
+
+.service-card p {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.service-card .link {
+  display: inline-block;
+  margin-top: 4px;
+}
